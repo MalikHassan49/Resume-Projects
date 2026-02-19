@@ -1,0 +1,156 @@
+body {
+  font-family: Arial;
+  margin: 0px;
+  height: 2000px;
+}
+
+.site-header {
+    display: flex;
+    height: 60px;
+    border: 1px solid black;
+    background-color: black;
+}
+
+.location-container {
+  width: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+ 
+}
+.search-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 550px;
+}
+
+.header-content {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.deliver-text-class {
+  color: lightgray;
+  margin-top: 5px;
+  font-size: 12px;
+}
+
+.to-text-class {
+  color: lightgray;
+  word-spacing: 2;
+  font-size: 12px;
+  margin-right: 27px;
+}
+
+.country-text-class {
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+}
+
+.location-image {
+  width: 20px;
+  margin-top: -6px;
+  margin-bottom: -4px;
+  margin-right: -7px;
+}
+
+.search-icon {
+  width: 20px;
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+.search-text-container {
+  width: 470px;
+  height: 36px;
+  font-size: 16px;
+  border-radius: 0px;
+  border-style: solid;
+  border-width: 1px;
+  margin-left: -1px;
+  margin-right: -1px;
+  /* border-collapse: collapse; */
+}
+
+.section1 {
+  height: 39px;
+  background-color: #f3f3f3;
+  border-radius: 4px 0px 0px 4px ;
+}
+
+.search-icon-button {
+  background-color: rgba(238, 156, 4, 0.849);
+  padding-top: 3px;
+  padding-bottom: 3px;
+  padding-right: 8px;
+  padding-left: 8px;
+  border-radius: 0px 4px 4px 0px;
+  border-style: solid;
+  border-color: gray;
+  border-width: 1px;
+
+}
+
+.search-bar-outline {
+  display: flex;
+  margin-left: 50px;
+  transition: border-color 0.15s;
+}
+
+.search-bar-outline:hover {
+  border-width: 2px;
+  border-style: solid;
+  border-radius: 4px;
+  border-color: rgba(243, 162, 13, 0.932);
+}
+
+.hello-signin-text {
+  font-size: 12px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  color: white;
+}
+
+.return-order-container {
+  display: inline-block;
+}
+
+.return-order {
+  padding-right: 12px;
+}
+.cart-icon {
+   margin-top: -9px;
+   position: relative;
+  }
+
+.cart-text {
+ position: absolute;
+ top: 20px;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.section2 {
+  font-weight: bold;
+  margin: 15px 7px 15px 10px;
+  color: white;
+  background-color: black;
+  border: none;
+}
+
+
+.section3 {
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  background-color: black;
+  border: none;
+}
+

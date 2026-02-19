@@ -1,0 +1,129 @@
+.overlay-class {
+  background-color: rgb(226, 231, 230);
+}
+
+.images-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap: 20px;
+}
+
+.image-1,
+.image-2,
+.image-3,
+.image-4 {
+  width: 215px;
+  height: 300px;
+  object-fit: cover;
+  object-position: left;
+}
+
+.image-1-container,
+.image-2-container,
+.image-3-container,
+.image-4-container {
+  display: inline-block;
+  background-color: white;
+  padding: 65px 15px 13px 15px;
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.image-1-container {
+  margin-left: 12px;
+}
+
+.image-4-container {
+  margin-right: 12px;
+}
+
+.image-1-container img,
+.image-2-container img,
+.image-3-container img,
+.image-4-container img {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.image-2-container img,
+.image-3-container img,
+.image-4-container img {
+   margin-top: 25px;
+}
+
+.image-1-uppertext,
+.image-2-uppertext,
+.image-3-uppertext,
+.image-4-uppertext {
+  position: absolute;
+  top: 18px;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.image-2-uppertext,
+.image-3-uppertext,
+.image-4-uppertext {
+   line-height: 27px;
+}
+
+/* +++++++++++++++++++++++++++++++++ */
+
+.image-5,
+.image-6,
+.image-7,
+.image-8 {
+  width: 215px;
+  height: 300px;
+  object-fit: cover;
+  object-position: left;
+}
+
+.image-5-container,
+.image-6-container,
+.image-7-container,
+.image-8-container {
+  display: inline-block;
+  background-color: white;
+  padding: 65px 15px 15px 15px;
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.image-5-container {
+  margin-left: 12px;
+}
+
+.image-8-container {
+  margin-right: 12px;
+}
+
+.image-5-container img,
+.image-6-container img,
+.image-7-container img,
+.image-8-container img {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.image-5-container img,
+.image-7-container img,
+.image-8-container img {
+   margin-top: 25px;
+}
+
+.image-5-uppertext,
+.image-7-uppertext,
+.image-8-uppertext {
+   line-height: 27px;
+}
+
+.image-5-uppertext,
+.image-6-uppertext,
+.image-7-uppertext,
+.image-8-uppertext {
+  position: absolute;
+  top: 18px;
+  font-size: 25px;
+  font-weight: bold;
+}

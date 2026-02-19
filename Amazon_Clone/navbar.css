@@ -1,0 +1,64 @@
+nav {
+  border: 1px solid black;
+  display: flex;
+  height: 40px;
+  background-color: rgb(34, 47, 61);
+  align-items: center;
+}
+
+.hamburger-menu-icon {
+  fill: white;
+}
+
+.all-menu-container {
+   width: 95px;
+   margin-left: 30px;
+   position: relative;
+   color: white;
+}
+
+.all-text-class {
+  font-weight: bold;
+  display: inline-block;
+  position: absolute;
+  top: 2px;
+  left: 16px;
+  font-size: 14px;
+}
+
+.button-flexbox {
+    width: 440px;
+}
+
+.button {
+  margin-right: 20px;
+  padding: 0px;
+  color: white;
+  background-color:  rgb(34, 47, 61);
+  border-style: solid;
+  border-color: rgb(34, 47, 61);
+}
+
+.special-button {
+padding: 0px;
+  color: white;
+  background-color:  rgb(34, 47, 61);
+  border-style: solid;
+  border-color: rgb(34, 47, 61);
+}
+
+.button:hover,
+.special-button:hover {
+  border: 1px solid white;
+}
+
+.deals-class {
+  display: flex;
+  flex: 1;
+  justify-content: end;
+  align-items: end;
+  margin-right: 20px;
+  font-weight: bold;
+  font-size: 14px;
+  color: white;
+}
